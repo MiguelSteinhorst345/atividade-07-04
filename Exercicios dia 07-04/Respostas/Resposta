@@ -1,0 +1,18 @@
+1)Sim, o elemento ficou maior que 200px
+
+2)Agora o elemento não ficou maior que 200px
+
+3)Quem afasta os elementos é o margin
+
+4)Tamanho total: 250px   
+
+5)Tamanho agora 200px
+
+6)Porque, por padrão, uma div é um elemento block e ocupa 100% da larguta disponivel
+
+7)O espaço entre as duas div é 20px não 40 px pois a margem inferior da Box1 e a margem superior da
+Box 2 não se somam elas se fundem em uma só
+
+8)
+
+9)Adiciona box sizing border box, o elemento agora não ultrapassa 200px
